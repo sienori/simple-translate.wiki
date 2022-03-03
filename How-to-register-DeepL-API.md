@@ -1,0 +1,1 @@
+This page shows you how to use DeepL API with Simple Translate.
