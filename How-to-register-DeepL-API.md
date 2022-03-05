@@ -12,5 +12,5 @@ https://www.deepl.com/pro-account/summary
 ![Auth key](https://user-images.githubusercontent.com/29514424/156576354-0355040e-0012-4931-a05d-9b5d4df98db1.png)
 
 ### 3. Setting up Simple Translate
-On the Simple Translate settings page, set the translation engine to `DeepL API` and enter your `DeepL API plan` and `authentication key`.  
+On the Simple Translate settings page, set the translation engine to `DeepL API` and enter your `DeepL API plan` and `Authentication key`.  
 ![image](https://user-images.githubusercontent.com/29514424/156576592-43518c7d-5ab7-4eb5-8a4f-2effb1469f9d.png)
